@@ -1,0 +1,6 @@
+{
+  "best_model": "Logistic Regression",
+  "selection_metric": "5-fold CV F1",
+  "train_rows": 5634,
+  "test_rows": 1409
+}

@@ -1,0 +1,5 @@
+Model,CV F1,Accuracy,Precision,Recall,F1
+Logistic Regression,0.6286,0.7374,0.5034,0.7834,0.613
+Decision Tree,0.6152,0.7551,0.5269,0.7594,0.6221
+Random Forest,0.605,0.763,0.5469,0.623,0.5825
+Gradient Boosting,0.5902,0.8062,0.6735,0.5241,0.5895
